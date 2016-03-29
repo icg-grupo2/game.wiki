@@ -10,7 +10,7 @@ If want more information about the team go [here](Team).
 
 | Registration | Name           | Role      |
 |--------------|----------------|-----------|
-|              | Carlos Coêlho  | Manager   |
+| 10/0048021   | Carlos Coêlho  | Manager   |
 |              | Michel Camargo | Developer |
 |              | Lucas Freita   | Developer |
 | 11/0135431   | Paulo Tada     | Design    |
