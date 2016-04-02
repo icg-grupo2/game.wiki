@@ -17,9 +17,9 @@ For academic purpose, everyone, in some point of the project, will play the role
 
 | Registration | Name           | Role          | E-mail              |
 |--------------|----------------|---------------|---------------------|
-|              | Carlos Coêlho  | Manager       |                     |
+| 10/0048021   | Carlos Coêlho  | Manager       | carlospecter@gmail.com |
 |              | Michel Camargo | Developer     |                     |
-|              | Lucas Freita   | Developer     |                     |
+|              | Lucas Freitas  | Developer     |                     |
 | 11/0135431   | Paulo Tada     | Game Designer | paulohtfs@gmail.com |
 
 TODO: add: team back history, successfull cases of projects, location, name of the team, resume experience of each member, and with game development.
