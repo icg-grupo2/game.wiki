@@ -23,3 +23,9 @@ For academic purpose, everyone, in some point of the project, will play the role
 | 11/0135431   | Paulo Tada     | Game Designer | paulohtfs@gmail.com |
 
 TODO: add: team back history, successfull cases of projects, location, name of the team, resume experience of each member, and with game development.
+
+
+## Team back history
+
+### Carlos Coêlho
+Undergraduated sotware engineer with some experience in game development, but mostly with web development. He's contributed to the development of a Python game named [Space Wars](https://github.com/spacewars/spacewars) and some other games and institutional game engine.
