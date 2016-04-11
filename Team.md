@@ -44,6 +44,7 @@ Formation: Software Enginner (Undergraduated);
 Experience: web development with Python/DJango, Ruby/Rails, JavaWeb and PHP5.
 mobile development with Java and Ionic/AngulaJS.
 DevOps with automation of infrastructure, deployment, continuous delivery
-workflow. Graphic design for advertising and marketing using Photoshop and Illustrator. No experience with game development;
+workflow. Graphic design for advertising and marketing using Photoshop and
+Illustrator. No experience with game development;
 
 Others Projects: [Softwarepublico Brasileiro](https://softwarepublico.gov.br)
